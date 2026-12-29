@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+simulation/*.csv
+simulation/*.npz
+simulation/runtime.json
+simulation/verification.json
+Computational_Evidence/Simulation_Evidence.zip
+Figures/
+secondary_results/
